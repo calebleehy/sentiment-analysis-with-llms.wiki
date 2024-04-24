@@ -1,4 +1,3 @@
-Welcome to the gxs-sentiment-analysis wiki!
-# Home Page
+# Welcome to the gxs-sentiment-analysis wiki!
 
 General information about our project:

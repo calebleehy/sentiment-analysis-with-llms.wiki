@@ -1,1 +1,1 @@
-Welcome to the gxs-sentiment-analysis wiki!
+Welcome to the sentiment-analysis-with-llms wiki!
